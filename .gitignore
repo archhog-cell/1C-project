@@ -1,0 +1,31 @@
+# Бинарные файлы 1С 
+*.cf
+*.epf
+*.cfe
+*.cfu
+
+# Системные и временные файлы 1С 
+1cv8*.ord
+*.bak
+*.tmp
+*.log
+1C/
+.cache/
+
+# Файлы Конфигуратора 
+*.xml
+!src/**/*.xml
+
+# Файлы ОС 
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE 
+.vscode/
+.idea/
+*.swp
+
+# Логи и отчёты 
+*.txt
+!README.md
