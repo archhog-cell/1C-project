@@ -4,10 +4,10 @@ import subprocess
 
 # === НАСТРОЙКИ (измените под себя) ===
 # Путь к папке вашей базы 1С (как в списке баз 1С:Предприятие)
-IB_PATH = r"C:\Users\georg\Documents\ванси\Trade_manage_ex"
+IB_PATH = r"C:\Users\georg\Documents\ванси\Обучение\2_8\db"
 
 # Путь к исполняемому файлу 1С
-DESIGNER_PATH = r"C:\Program Files (x86)\1cv8t\common\1cestartt.exe"
+DESIGNER_PATH = r"C:\Program Files (x86)\1cv8t\8.3.27.1606\bin\1cv8t.exe"
 
 # Папка для выгрузки (относительно корня репозитория)
 DUMP_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
