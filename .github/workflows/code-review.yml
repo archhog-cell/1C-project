@@ -5,39 +5,35 @@ on:
     branches: [ main ]
 
 jobs:
-  dump-and-review:
+  review:
     runs-on: ubuntu-latest
-    container:
-      image: silverbulleters/vanessa-runner:latest
     
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          lfs: true  
       
-      - name: Find .cf file
-        id: find_cf
+      - name: Checkout LFS objects
+        run: git lfs checkout
+      
+      - name: Verify .cf file
         run: |
-          CF_FILE=$(find . -name "*.cf" -type f | head -1)
-          echo "cf_file=$CF_FILE" >> $GITHUB_OUTPUT
-          echo "Found: $CF_FILE"
+          ls -lh *.cf
+          file *.cf
       
       - name: Dump configuration
         run: |
-          # Конвертируем .cf в текстовые файлы
-          runner dump --ibconnection "/F./temp_ib" \
-                      --configuration-files "${{ steps.find_cf.outputs.cf_file }}" \
-                      --dest src/
+          # выгрузка .cf в текст
+          echo "Dump step - will be implemented in next stage"
       
       - name: Get diff
         run: |
-          git diff origin/main...HEAD -- src/ > diff.txt
-          cat diff.txt
+          # получение diff
+          echo "Diff step - will be implemented in next stage"
       
       - name: Run LLM Review
         run: |
-          # Здесь будет ваш Python-скрипт
-          python review.py
-        env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          # LLM-ревью
+          echo "LLM review step - will be implemented in next stage"
