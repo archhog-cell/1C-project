@@ -127,7 +127,7 @@
 		<Metadata name="Document.ПКО.Help" id="61299f80-184c-4e9b-824b-c99aa40f372f.1" configVersion="4a213beecb026a44888ec9d7ccc3470600000000"/>
 		<Metadata name="Document.ПКО.ManagerModule" id="61299f80-184c-4e9b-824b-c99aa40f372f.2" configVersion="b463bf46aede4a4a9ba786a7e9eb560f00000000"/>
 		<Metadata name="Document.ПКО.ObjectModule" id="61299f80-184c-4e9b-824b-c99aa40f372f.0" configVersion="b33c9c80437d4a4a9b7a1a6bd71b68fb00000000"/>
-		<Metadata name="Document.ПоступлениеТоваров" id="55e085e1-f62a-49f9-82f4-f853963733d8" configVersion="1f1d456b40621940a15ec32011dc57e800000000">
+		<Metadata name="Document.ПоступлениеТоваров" id="55e085e1-f62a-49f9-82f4-f853963733d8" configVersion="224141ee9d14e64db22da61fb10a79d800000000">
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Услуги.Attribute.Цена" id="0a65392d-b506-4801-8874-93f6a72ce2dc"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Услуги.Attribute.Количество" id="112ce2eb-4a50-4f70-bb19-e4c4c0b28464"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Цена" id="14986dce-b5aa-4cf7-983a-86b0d6465848"/>
@@ -151,7 +151,7 @@
 		</Metadata>
 		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="5d9c241a-6445-4196-a387-11d22f5f58ca" configVersion="9f8ab65e2b058b42b62a5b832c23f52e00000000"/>
 		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="5d9c241a-6445-4196-a387-11d22f5f58ca.0" configVersion="471bddacf2999748bb97deef0aa5bdc300000000"/>
-		<Metadata name="Document.ПоступлениеТоваров.ObjectModule" id="55e085e1-f62a-49f9-82f4-f853963733d8.0" configVersion="57574df9d1c2cf479dd483178023411300000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.ObjectModule" id="55e085e1-f62a-49f9-82f4-f853963733d8.0" configVersion="6ef741743ecb3e459275d53cf675afad00000000"/>
 		<Metadata name="Document.РКО" id="4d2ad032-2ef5-4643-bcad-82c31d2c2191" configVersion="f5f4d263f08f8e4ea125034639bb1bec00000000">
 			<Metadata name="Document.РКО.Attribute.Валюта" id="0fb4a132-8d0e-479b-9d93-352b4d653378"/>
 			<Metadata name="Document.РКО.Attribute.ДокументОснование" id="11c882e5-d989-4979-b4f1-8d41b8391f74"/>
