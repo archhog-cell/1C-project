@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыбратьДанные" id="7">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ВыбратьДанные</CommandName>
+				<ExtendedTooltip name="ФормаВыбратьДанныеРасширеннаяПодсказка" id="8"/>
+			</Button>
+			<Button name="ФормаКурсОМ" id="9">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КурсОМ</CommandName>
+				<ExtendedTooltip name="ФормаКурсОМРасширеннаяПодсказка" id="10"/>
+			</Button>
+			<Button name="ФормаКурсЗапросом" id="14">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КурсЗапросом</CommandName>
+				<ExtendedTooltip name="ФормаКурсЗапросомРасширеннаяПодсказка" id="15"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="ДатаНачала" id="1">
+			<DataPath>Объект.ДатаНачала</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="ДатаОкончания" id="4">
+			<DataPath>Объект.ДатаОкончания</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Валюта" id="11">
+			<DataPath>Валюта</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВалютаКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="ВалютаРасширеннаяПодсказка" id="13"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РаботаСРегистрамиСведений</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Валюта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыбратьДанные" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьДанные</Action>
+		</Command>
+		<Command name="КурсОМ" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс ОМ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс ОМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КурсОМ</Action>
+		</Command>
+		<Command name="КурсЗапросом" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс запросом</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс запросом</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КурсЗапросом</Action>
+		</Command>
+	</Commands>
+</Form>

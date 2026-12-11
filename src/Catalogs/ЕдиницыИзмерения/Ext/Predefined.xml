@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="d55651a6-4bb4-4d5e-bd24-7d4910929960">
+		<Name>Кг</Name>
+		<Code>000000001</Code>
+		<Description>Кг.</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="90b6e389-57e4-4a56-bace-2c160db8019e">
+		<Name>Литр</Name>
+		<Code>000000002</Code>
+		<Description>Литр</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1292f8b8-d80f-4c60-bd0f-9a874be3dad4">
+		<Name>Шт</Name>
+		<Code>000000003</Code>
+		<Description>Шт.</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
