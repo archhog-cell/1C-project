@@ -1,0 +1,43 @@
+name: 1C Code Review
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  dump-and-review:
+    runs-on: ubuntu-latest
+    container:
+      image: silverbulleters/vanessa-runner:latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Find .cf file
+        id: find_cf
+        run: |
+          CF_FILE=$(find . -name "*.cf" -type f | head -1)
+          echo "cf_file=$CF_FILE" >> $GITHUB_OUTPUT
+          echo "Found: $CF_FILE"
+      
+      - name: Dump configuration
+        run: |
+          # Конвертируем .cf в текстовые файлы
+          runner dump --ibconnection "/F./temp_ib" \
+                      --configuration-files "${{ steps.find_cf.outputs.cf_file }}" \
+                      --dest src/
+      
+      - name: Get diff
+        run: |
+          git diff origin/main...HEAD -- src/ > diff.txt
+          cat diff.txt
+      
+      - name: Run LLM Review
+        run: |
+          # Здесь будет ваш Python-скрипт
+          python review.py
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
