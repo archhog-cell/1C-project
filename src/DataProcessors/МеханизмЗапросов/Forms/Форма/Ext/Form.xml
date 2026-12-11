@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыполнитьЗапрос" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ВыполнитьЗапрос</CommandName>
+				<ExtendedTooltip name="ФормаВыполнитьЗапросРасширеннаяПодсказка" id="2"/>
+			</Button>
+			<Button name="ФормаВиртуальныеТаблицы" id="6">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ВиртуальныеТаблицы</CommandName>
+				<ExtendedTooltip name="ФормаВиртуальныеТаблицыРасширеннаяПодсказка" id="7"/>
+			</Button>
+			<Button name="ФормаНезависимыеИсточники" id="14">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.НезависимыеИсточники</CommandName>
+				<ExtendedTooltip name="ФормаНезависимыеИсточникиРасширеннаяПодсказка" id="15"/>
+			</Button>
+			<Button name="ФормаИспользованиеСоеднений" id="16">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ИспользованиеСоеднений</CommandName>
+				<ExtendedTooltip name="ФормаИспользованиеСоедненийРасширеннаяПодсказка" id="17"/>
+			</Button>
+			<Button name="ФормаВременныеТаблицы" id="29">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ВременныеТаблицы</CommandName>
+				<ExtendedTooltip name="ФормаВременныеТаблицыРасширеннаяПодсказка" id="30"/>
+			</Button>
+			<Button name="ФормаПакетныйЗапрос" id="31">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПакетныйЗапрос</CommandName>
+				<ExtendedTooltip name="ФормаПакетныйЗапросРасширеннаяПодсказка" id="32"/>
+			</Button>
+			<Button name="ФормаЛитералЗначение" id="33">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЛитералЗначение</CommandName>
+				<ExtendedTooltip name="ФормаЛитералЗначениеРасширеннаяПодсказка" id="34"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="ДатаСреза" id="8">
+			<DataPath>ДатаСреза</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаСрезаКонтекстноеМеню" id="9"/>
+			<ExtendedTooltip name="ДатаСрезаРасширеннаяПодсказка" id="10"/>
+		</InputField>
+		<InputField name="Номенклатура" id="11">
+			<DataPath>Номенклатура</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НоменклатураКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="13"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="18">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="19"/>
+			<ChildItems>
+				<InputField name="ВидЦены" id="20">
+					<DataPath>ВидЦены</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВидЦеныКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ВидЦеныРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ДокументПродажи" id="26">
+					<DataPath>ДокументПродажи</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументПродажиКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ДокументПродажиРасширеннаяПодсказка" id="28"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<SpreadSheetDocumentField name="ТабДок" id="3">
+			<DataPath>ТабДок</DataPath>
+			<ContextMenu name="ТабДокКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="ТабДокРасширеннаяПодсказка" id="5"/>
+		</SpreadSheetDocumentField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.МеханизмЗапросов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТабДок" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таб док</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаСреза" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата среза</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Номенклатура" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументПродажи" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ продажи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.СбытТоваров</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦены" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыполнитьЗапрос" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить запрос</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить запрос</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьЗапрос</Action>
+		</Command>
+		<Command name="ВиртуальныеТаблицы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виртуальные таблицы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виртуальные таблицы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВиртуальныеТаблицы</Action>
+		</Command>
+		<Command name="НезависимыеИсточники" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Независимые источники</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Независимые источники</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НезависимыеИсточники</Action>
+		</Command>
+		<Command name="ИспользованиеСоеднений" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использование соеднений</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использование соеднений</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИспользованиеСоеднений</Action>
+		</Command>
+		<Command name="ВременныеТаблицы" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Временные таблицы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Временные таблицы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВременныеТаблицы</Action>
+		</Command>
+		<Command name="ПакетныйЗапрос" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пакетный запрос</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пакетный запрос</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПакетныйЗапрос</Action>
+		</Command>
+		<Command name="ЛитералЗначение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Литерал значение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Литерал значение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЛитералЗначение</Action>
+		</Command>
+	</Commands>
+</Form>
