@@ -1,1 +1,9 @@
+# === Git LFS: отслеживать большие файлы 1С ===
 *.cf filter=lfs diff=lfs merge=lfs -text
+*.epf filter=lfs diff=lfs merge=lfs -text
+*.cfe filter=lfs diff=lfs merge=lfs -text
+*.cfu filter=lfs diff=lfs merge=lfs -text
+# === Бинарные файлы (опционально) ===
+*.1CD filter=lfs diff=lfs merge=lfs -text
+*.mxl filter=lfs diff=lfs merge=lfs -text
+*.geo filter=lfs diff=lfs merge=lfs -text
