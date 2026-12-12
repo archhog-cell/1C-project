@@ -4,6 +4,11 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
 jobs:
   review:
     runs-on: ubuntu-latest
@@ -25,7 +30,6 @@ jobs:
       - name: Get diff of 1C sources
         id: get_diff
         run: |
-          # Сравниваем только текстовые файлы в папке src/
           git diff origin/${{ github.base_ref }}...HEAD -- src/ > diff.txt
           
           if [ -s diff.txt ]; then
@@ -41,7 +45,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
-	  GITHUB_REPOSITORY: ${{ github.repository }}
-          YANDEX_API_KEY: ${{ secrets.YANDEX_API_KEY }}     
-          YANDEX_CATALOG_ID: ${{ secrets.YANDEX_CATALOG_ID }} 
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          YANDEX_API_KEY: ${{ secrets.YANDEX_API_KEY }}
+          YANDEX_CATALOG_ID: ${{ secrets.YANDEX_CATALOG_ID }}
         run: python scripts/review.py
